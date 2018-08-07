@@ -1,12 +1,11 @@
 # The Bavarian Team:
 ## Redwiz666
-### The Bavarian Overseer/ Coding, bug fixer 
+### -The Bavarian Overseer--Coding, bug fixer 
 ## Jiandie1
-### The art guy/Art 
+### The Art Guy--Art implementation for gameworld
 ## gwa2100
-### Imperial dictator/Coding, project mgmt 
+### Imperial Dictator--Coding, Project Management 
 ## icigator
-### Single Gator for life/ensures files are only appended never overwritten (>>) 
+### Single Gator for life--code input validation, ensures files are only appended never overwritten (>>) 
 ## Comrob2018
-### Newb/Coding, minor bug fixer
-####If you have any suggestions or comments please let us know. 
+### Newb/Coding--Bug Fixer and Minor Code Enhancement
