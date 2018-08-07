@@ -1,1 +1,1 @@
-Art Below
+## For any updates for game art please contact Jiandie1.
