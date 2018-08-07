@@ -1,6 +1,6 @@
 # The Bavarian Team:
 ## Redwiz666
-### - The Bavarian Overseer--Coding, and Bug Fixer 
+### - The Bavarian Overseer--Origianl Game Creator, Coding, and Bug Fixer 
 ## Jiandie1
 ### - The Art Guy--Art implementation for gameworld, and Bug Fixer
 ## gwa2100
@@ -8,4 +8,4 @@
 ## icigator
 ### - Single Gator for life--code input validation, ensures files are only appended never overwritten (>>) 
 ## Comrob2018
-### - Newb--Coding, and Bug Fixer
+### - Newb--Coding, Bug Fixer, and Wiki Contributor
