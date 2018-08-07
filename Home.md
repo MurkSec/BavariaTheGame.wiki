@@ -1,1 +1,3 @@
-Welcome to the BavariaTheGame wiki!
+# Welcome to the BavariaTheGame wiki!
+
+
