@@ -1,4 +1,4 @@
-# Here is the Team:****
+# The Bavarian Team:
 ## Redwiz666
 ### The Bavarian Overseer/ Coding, bug fixer 
 ## Jiandie1
@@ -9,3 +9,4 @@
 ### Single Gator for life/ensures files are only appended never overwritten (>>) 
 ## Comrob2018
 ### Newb/Coding, minor bug fixer
+####If you have any suggestions or comments please let us know. 
