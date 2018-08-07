@@ -8,4 +8,4 @@
 ## icigator
 ### - Single Gator for life--code input validation, ensures files are only appended never overwritten (>>) 
 ## Comrob2018
-### - Newb--Coding, Bug Fixer, and Minor Code Enhancement
+### - Newb--Coding, and Bug Fixer
