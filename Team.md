@@ -1,8 +1,8 @@
 # The Bavarian Team:
 ## Redwiz666
-### - The Bavarian Overseer--Origianl Game Creator, Coding, and Bug Fixer 
+### - The Bavarian Overseer--Original Game Creator, Coding, and Bug Fixer 
 ## Jiandie1
-### - The Art Guy--Art implementation for gameworld, and Bug Fixer
+### - The Art/Storyline Guy--Art creation & implementation, storyboarding, narrative writing
 ## gwa2100
 ### - Imperial Dictator--Coding, and Project Management 
 ## ichigator
