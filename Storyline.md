@@ -1,1 +1,33 @@
-# Bavaria is a land of magic, monsters, mystery, and excitement around every turn. Your journey starts with a simple request to retrieve a small item. But that is only the beggining, your journey will take you from the depths of an ancient cavern system to a grand castle.
+(Country that will eventually be caled something other than Bavaria) is a land of magic, monsters, mystery, and excitement around every turn. 
+
+1) Basic story outline:
+   - You arrive in the city to find work. You are presented with three quest options. After completing each quest/dungeon and defeating its boss, you are rewarded by the king. Completion of all three initial quests unlocks a fourth and final quest. 
+
+2) Intro
+   - You are a destitute former {class} who travels the land looking for work. You arrive in the capital city hoping to find a more permanent position somewhere. At the first tavern you stop in, you find a group of guards drinking together and grumbling about recent troubles. Apparently there are several issues plagueing the city and causing problems for the guards, and they can't seem to handle these isssues themselves. There are three possible choices to take (currently only one exists):
+
+3) First Quest
+    - Prompt: The king's crown was stolen by goblins in the night. Several guards have entered the cave where the goblins are known to live, but none have returned. Kill the goblin king and retrieve the king's crown.
+   - Takes place in a cave, where many walls are impassable and you must find the correct path through the cave system.
+   - Potential creatures:
+     - Enemies:
+       - Giant spiders
+       - Goblins
+       - Goblin King
+     - Non-enemies:
+       - Fairies, which heal the player to full health
+       - Imp vendors, which sell one random item at a random price
+
+4) Second Quest
+   - Prompt: 
+   - 
+
+5) Third Quest
+   - Prompt: 
+   - 
+
+6) Final Quest
+   - 
+   - 
+
+¯\_(ツ)_/¯
