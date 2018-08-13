@@ -21,7 +21,7 @@
 
 4) Second Quest
    - Prompt: Bandits have been harassing trade caravans and robbing travelers on the roads near the city. They are led by the fearsome Risher the {random adjective}, and are believed to be operating out of the forest north of the city. Find and defeat Risher, and bring back his head to claim the reward.
-   - Takes place in a forest. Very few impassable tiles (downed trees/thick brush blocking your path), but the boss' location is unknown to the player.
+   - Takes place in a forest. Very few impassable tiles (downed trees/thick brush blocking your path).
    - Potential creatures:
      - Enemies:
        - Wolves
@@ -33,8 +33,17 @@
        - Witch (very rare), who will drop a free, powerful potion for the player
 
 5) Third Quest
-   - Prompt: 
-   - 
+   - Prompt: There have been reports of fearsome creatures coming from the nearby hills. Villagers report trolls, the living dead, and men covered in strange markings. Investigate these occurences and defeat any enemies you encounter.
+   - Takes place in the foothills of the nearby mountains. Moderate number of impassable tiles (too steep to climb/cliffs). 
+   - Potential creatures:
+     - Enemies:
+       - Skeletons
+       - Trolls
+       - Grok, Troll Chieftain
+     - Non-enemies:
+       - Fairies, which will heal the player to full health
+       - Shamans, who teach the player random spells for a random amount of gold
+       - Conrads the Hermit, who will teach the player some shit that permanently increases their STR
 
 6) Final Quest
    - 
