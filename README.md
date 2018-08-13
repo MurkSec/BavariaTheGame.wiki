@@ -4,7 +4,7 @@
 **Main Version** | v0.01
 **Dev Version**  | v0.01Dev
 
-A Text-Based Rogue-Like Adventure Game.  Based around games of old, you are an adventurer set on discovering a secret.  More to come.
+A Text-Based Rogue-Like Adventure Game. A good old-fashioned fantasy adventure where you kill monsters, discover secrets, and rescue the princess.  More to come.
 
 ![alt text](https://github.com/redwiz666/BavariaTheGame/blob/Development/bavarialogo.PNG "Logo Title Text 1")
 
