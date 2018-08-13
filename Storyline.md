@@ -16,11 +16,21 @@
        - Goblin King
      - Non-enemies:
        - Fairies, which heal the player to full health
-       - Imp vendors, which sell one random item at a random price
+       - Imp vendors, which sell one random weapon or armor item at a random price
+       - Leprechaun (very rare) who will drop a random amount of free gold
 
 4) Second Quest
-   - Prompt: 
-   - 
+   - Prompt: Bandits have been harassing trade caravans and robbing travelers on the roads near the city. They are led by the fearsome Risher the {random adjective}, and are believed to be operating out of the forest north of the city. Find and defeat Risher, and bring back his head to claim the reward.
+   - Takes place in a forest. Very few impassable tiles (downed trees/thick brush blocking your path), but the boss' location is unknown to the player.
+   - Potential creatures:
+     - Enemies:
+       - Wolves
+       - Bandits
+       - Bandit leader Risher
+     - Non-enemies:
+       - Fairies, which will heal the player to full health
+       - Elves, which will sell random potions to the player for a random price
+       - Witch (very rare), who will drop a free, powerful potion for the player
 
 5) Third Quest
    - Prompt: 
@@ -30,4 +40,4 @@
    - 
    - 
 
-¯\_(ツ)_/¯
+¯\\_(ツ)_/¯
