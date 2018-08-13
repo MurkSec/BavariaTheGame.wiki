@@ -45,7 +45,12 @@
        - Shamans, who teach the player random spells for a random amount of gold
        - Conrads the Hermit, who will teach the player some shit that permanently increases their STR
 
-6) Final Quest
+6) Quest Rewards
+   - Completion of your first quest earns you an induction into the King's Guard.
+   - Completion of your second quest earns you a promotion to Captain of the Guard
+   - Completion of your third quest earns you the honor of being knighted by the King, which adds a "Sir _" flag to the character.
+
+7) Final Quest
    - 
    - 
 
