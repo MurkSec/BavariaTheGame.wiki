@@ -4,7 +4,7 @@
    - You arrive in the city to find work. You are presented with three quest options. After completing each quest/dungeon and defeating its boss, you are rewarded by the king. Completion of all three initial quests unlocks a fourth and final quest. 
 
 2) Intro
-   - You are a destitute former {class} who travels the land looking for work. You arrive in the capital city hoping to find a more permanent position somewhere. At the first tavern you stop in, you find a group of guards drinking together and grumbling about recent troubles. Apparently there are several issues plagueing the city and causing problems for the guards, and they can't seem to handle these isssues themselves. There will be three possible choices (currently only one exists):
+   - You are a destitute {class} who travels the land looking for jobs. You arrive in the capital city hoping to find a more permanent work. At the first tavern you stop in, you find a group of guards drinking together and grumbling about recent troubles. Apparently there are several issues plagueing the city and causing problems for the guards, and they can't seem to handle these isssues themselves. There will be three possible choices (currently only one exists):
 
 3) First Quest
     - Prompt: The king's crown was stolen by goblins in the night. Several guards have entered the cave where the goblins are known to live, but none have returned. Kill the goblin king and retrieve the king's crown.
